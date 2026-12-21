@@ -39,11 +39,9 @@ export default function BentoVideoCard({ project }: BentoVideoCardProps) {
       : project.id === "switch-journal"
         ? "object-left"
         : "object-center";
-  const mediaClassName = `absolute inset-0 h-full w-full object-cover ${objectPosition} ${
-    isFoodShareHero
-      ? "transition-transform duration-500 ease-out will-change-transform group-hover:scale-[1.015]"
-      : "transition-transform duration-700 ease-out group-hover:scale-105"
-  }${invertFallback ? " invert" : ""}`;
+  const mediaClassName = `absolute inset-0 h-full w-full object-cover ${objectPosition} transition-transform duration-700 ease-out group-hover:scale-105${
+    invertFallback ? " invert" : ""
+  }`;
 
   const card = (
     <motion.article
@@ -51,39 +49,57 @@ export default function BentoVideoCard({ project }: BentoVideoCardProps) {
       whileInView={{ opacity: 1, y: 0 }}
       viewport={{ once: true, amount: 0.2 }}
       transition={{ duration: 0.4, ease: [0.22, 1, 0.36, 1] }}
-      className={
-        isFoodShareHero
-          ? "group flex h-full flex-col overflow-hidden rounded-2xl border border-white/10 bg-[#090D16] transition-colors duration-500 ease-out hover:border-white/25"
-          : "group flex h-full flex-col overflow-hidden rounded-2xl border border-white/10 bg-[#090D16] transition-all duration-300 hover:-translate-y-1 hover:border-white/30"
-      }
+      className="group flex h-full flex-col overflow-hidden rounded-2xl border border-white/10 bg-[#090D16] transition-all duration-300 hover:-translate-y-1 hover:border-white/30"
     >
-      <div className="relative aspect-[4/3] w-full shrink-0 overflow-hidden bg-black md:aspect-video">
-        <Image
-          src={project.imagePath}
-          alt={project.title}
-          fill
-          className={mediaClassName}
-          sizes="(min-width: 768px) 50vw, 100vw"
-        />
-        {project.videoSrc ? (
-          <video
-            ref={videoRef}
-            autoPlay
-            muted
-            loop
-            playsInline
-            poster={project.imagePath}
-            src={project.videoSrc}
-            onCanPlay={() => setVideoReady(true)}
-            onError={() => setVideoReady(false)}
-            aria-hidden
-            className={
-              videoReady
-                ? mediaClassName
-                : "pointer-events-none absolute h-px w-px opacity-0"
-            }
-          />
-        ) : null}
+      <div
+        className={
+          isFoodShareHero
+            ? "relative aspect-[4/3] w-full shrink-0 overflow-hidden bg-[#111114] md:aspect-video"
+            : "relative aspect-[4/3] w-full shrink-0 overflow-hidden bg-black md:aspect-video"
+        }
+      >
+        {isFoodShareHero ? (
+          <div className="absolute inset-0 flex items-center justify-center bg-[#111114]">
+            <Image
+              src={project.imagePath}
+              alt="FoodShare monogram logo"
+              width={1080}
+              height={1080}
+              priority
+              sizes="(min-width: 768px) 40vw, 72vw"
+              className="h-[72%] w-auto object-contain transition-transform duration-300 ease-out group-hover:scale-105"
+            />
+          </div>
+        ) : (
+          <>
+            <Image
+              src={project.imagePath}
+              alt={project.title}
+              fill
+              className={mediaClassName}
+              sizes="(min-width: 768px) 50vw, 100vw"
+            />
+            {project.videoSrc ? (
+              <video
+                ref={videoRef}
+                autoPlay
+                muted
+                loop
+                playsInline
+                poster={project.imagePath}
+                src={project.videoSrc}
+                onCanPlay={() => setVideoReady(true)}
+                onError={() => setVideoReady(false)}
+                aria-hidden
+                className={
+                  videoReady
+                    ? mediaClassName
+                    : "pointer-events-none absolute h-px w-px opacity-0"
+                }
+              />
+            ) : null}
+          </>
+        )}
       </div>
 
       <div className="z-10 flex flex-col gap-3 p-4 md:p-6">
