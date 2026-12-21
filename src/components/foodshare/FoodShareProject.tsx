@@ -50,12 +50,12 @@ export default function FoodShareProject() {
     >
       <figure className="mt-12 overflow-hidden rounded-2xl border border-white/10 bg-zinc-900/50">
         <div className="flex items-center gap-4 p-6 md:p-8">
-          <div className="inline-flex h-14 w-14 shrink-0 items-center justify-center rounded-2xl bg-white p-1.5 shadow-md">
+          <div className="inline-flex h-24 w-24 shrink-0 items-center justify-center">
             <Image
-              src="/images/foodshare/fs-logo4.2.1.png"
-              alt="FoodShare fs monogram, a continuous ribbon in four segments."
-              width={514}
-              height={744}
+              src="/images/foodshare/foodshare-logo.png"
+              alt="FoodShare monogram logo"
+              width={1080}
+              height={1080}
               priority
               className="h-full w-full object-contain"
             />

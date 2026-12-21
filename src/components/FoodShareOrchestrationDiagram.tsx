@@ -439,15 +439,13 @@ export default function FoodShareOrchestrationDiagram() {
                   : ""
               }`}
             >
-              <div className="rounded-xl bg-white p-2">
-                <Image
-                  src="/images/foodshare/fs-logo4.2.1.png"
-                  alt="FoodShare fs monogram"
-                  width={514}
-                  height={744}
-                  className="h-16 w-auto"
-                />
-              </div>
+              <Image
+                src="/images/foodshare/foodshare-logo.png"
+                alt="FoodShare monogram logo"
+                width={1080}
+                height={1080}
+                className="h-28 w-28 object-contain drop-shadow-[0_2px_10px_rgba(0,0,0,0.55)]"
+              />
               <p className="text-xs font-medium tracking-tight">
                 .co (Profit) | .work (501c3)
               </p>
