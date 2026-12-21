@@ -25,9 +25,9 @@ export interface PortfolioData {
 export const portfolioData: PortfolioData = {
   hero: {
     title: "Tyson Frederick",
-    subtitle: "Cyber-Physical Architect & AI Prototyper",
+    subtitle: "Product Designer & Creative Technologist",
     description:
-      "Bridging generative digital systems with high-velocity operational QA.",
+      "Designing human-centered products, intuitive interfaces, and interactive prototypes that remove real-world friction.",
   },
   projects: [
     {
