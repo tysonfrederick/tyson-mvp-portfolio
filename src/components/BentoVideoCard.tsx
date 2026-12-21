@@ -54,7 +54,7 @@ export default function BentoVideoCard({ project }: BentoVideoCardProps) {
       <div
         className={
           isFoodShareHero
-            ? "relative aspect-[4/3] w-full shrink-0 overflow-hidden bg-[#111114] md:aspect-video"
+            ? "relative aspect-[4/3] w-full shrink-0 overflow-hidden bg-[#111114] md:aspect-auto md:h-[300px]"
             : "relative aspect-[4/3] w-full shrink-0 overflow-hidden bg-black md:aspect-video"
         }
       >
@@ -67,7 +67,7 @@ export default function BentoVideoCard({ project }: BentoVideoCardProps) {
               height={1080}
               priority
               sizes="(min-width: 768px) 40vw, 72vw"
-              className="h-[72%] w-auto object-contain transition-transform duration-300 ease-out group-hover:scale-105"
+              className="h-[72%] w-auto object-contain transition-transform duration-300 ease-out group-hover:scale-105 md:h-[86%]"
             />
           </div>
         ) : (

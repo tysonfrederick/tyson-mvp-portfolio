@@ -21,7 +21,7 @@ export default function Home() {
 
       <section
         aria-label="Projects"
-        className="mt-24 grid w-full grid-cols-1 gap-6 md:grid-cols-2"
+        className="mt-24 grid w-full grid-cols-1 gap-6 md:mt-16 md:grid-cols-2"
       >
         {projects.map((project) => (
           <div
