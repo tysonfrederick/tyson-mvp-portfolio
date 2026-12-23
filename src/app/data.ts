@@ -82,7 +82,7 @@ export const portfolioData: PortfolioData = {
       title: "Ergonomic Accessory for Creators",
       role: "Lead Product Designer (Hardware & Digital UX)",
       description:
-        "Engineered a physical computing accessory targeting repetitive tendon strain, validating rapid iterations from foam models to 3D prints.",
+        "Engineered an ergonomic hardware accessory targeting repetitive tendon strain, validating rapid iterations from clay and foam models to 3D prints.",
       videoSrc: "/videos/ergoclick-loop.mp4",
       imagePath: "/ergoclick.jpg",
       tags: ["Hardware Prototyping", "Biomechanics", "Business Strategy"],

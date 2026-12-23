@@ -33,15 +33,12 @@ export default function BentoVideoCard({ project }: BentoVideoCardProps) {
     Boolean(project.videoSrc) &&
     !videoReady;
   const isFoodShareHero = project.slug === "foodshare";
+  const isErgoClick = project.id === "ergoclick";
   const objectPosition =
-    project.id === "ergoclick"
-      ? "object-[85%_center]"
-      : project.id === "switch-journal"
-        ? "object-left"
-        : "object-center";
+    project.id === "switch-journal" ? "object-left" : "object-center";
   const mediaClassName = `absolute inset-0 h-full w-full object-cover ${objectPosition} transition-transform duration-700 ease-out group-hover:scale-105${
     invertFallback ? " invert" : ""
-  }`;
+  }${isErgoClick ? " brightness-95 contrast-105" : ""}`;
 
   const card = (
     <motion.article
@@ -98,6 +95,12 @@ export default function BentoVideoCard({ project }: BentoVideoCardProps) {
                 }
               />
             ) : null}
+            {isErgoClick ? (
+              <div
+                aria-hidden
+                className="pointer-events-none absolute inset-0 bg-[radial-gradient(ellipse_at_58%_62%,transparent_46%,rgba(0,0,0,0.38)_100%)]"
+              />
+            ) : null}
           </>
         )}
       </div>
@@ -107,7 +110,11 @@ export default function BentoVideoCard({ project }: BentoVideoCardProps) {
           {project.title}
         </h2>
         <p className="text-sm text-gray-400">{project.role}</p>
-        <p className="line-clamp-2 text-sm leading-relaxed text-gray-300">
+        <p
+          className={`text-sm leading-relaxed text-gray-300${
+            isErgoClick ? "" : " line-clamp-2"
+          }`}
+        >
           {project.description}
         </p>
         <ul className="flex flex-wrap gap-2">
