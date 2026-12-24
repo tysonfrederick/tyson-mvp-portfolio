@@ -39,8 +39,7 @@ export const catalogPlates: readonly CatalogPlate[] = [
 ];
 
 const paragraphs = [
-  "Insert the catalog introduction here. The table lists plates 1 through 28.",
-  "Replace each placeholder cell with the title, medium, and dimensions from the thesis.",
+  
 ] as const;
 
 export default function Catalog() {
