@@ -98,7 +98,7 @@ exploration. Artists’ adventures, conceptions, and creations make the very cul
 which we live. Artists are often at the forefront of culture as they set trends as others are seeking
 trends. They play with the newest things in unorthodox ways, and try to bend or break the rules.
 In doing so, they make amazing discoveries. Somehow being an artist is a great virtue that other
-people may or may not agree with and outcast or hold you dear to their heart because of, yet have a certain type of considerable respect for; if not for the work or practice, than the influence on
+people may or may not agree with and outcast or hold you dear to their heart because of, yet have a certain type of considerable respect for; if not for the work or practice, then the influence on
 their lives through ambition, style, and attitude. Artists have unusual perceptions, something
 harder and harder to find in a world becoming communicatively globalized and unified.</p>
 <ThesisPlate caption="Fig. 19. Tyson Frederick, grapes.jpg, 2007, Google Image search word: “random”, digital image,
@@ -159,7 +159,7 @@ pondering these, I have added non-definition and variability as ways to explain 
 Common objects are so normal that there is a pre-existing assumption with which the items are
 already imbued. This doesn’t mean it is the true definition of a thing. Nor does it mean we see
 it correctly, for our view can be more based on the final product, the final function, while
-denying the attribution to process or the affect products have on humanity. Considering that our
+denying the attribution to process or the effect products have on humanity. Considering that our
 idea of the world, right now, will cumulatively change or gather to some potential understanding,
 in the very next moment, I find process to be more important than result.</p>
 <p>Since I have already discredited my sense of things and their validity in the universe,
@@ -173,7 +173,7 @@ navigation. Frequently, I change the procedural process in order to reassure mys
 staying creative. With this type of artistic impression, I wonder how I can construct things in
 which I deliberately make sure that the use of variation produces many outcomes. This is one of
 the notions I have about my own artistic value; the ability to create a piece that is unique but is
-worked out by exploring different ways of generating objects, even if their existence lies in a
+worked out by exploring different ways of generating objects, even if their existence lies in
 computer programming languages, computer software, or the chronological foundation of these
 modern tools, mathematics, algorithms, and the study of realism.</p>
 <p>The navigation of my abstraction is to focus on keeping things out of mind, where ideas

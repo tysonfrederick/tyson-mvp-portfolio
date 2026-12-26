@@ -60,7 +60,7 @@ concentrated thought, as well as un-conceptual or abstracted aesthetics. It also
 to have a knowledge/material pool, collection or basis that the artist draws from, as well as the
 unknown, a phenomenal accumulation of things that have yet to be understood. These two
 elements seem to move independently along the course of creating and exploiting material from
-it’s normal use, exploring expression and idea by exposing hidden qualities.</p>
+its normal use, exploring expression and idea by exposing hidden qualities.</p>
 <p>Art has such a broad scope and though definition is necessary to currently define a thing,
 it is not necessarily the most pronounced meaning. In this sense, it is important to reach towards
 any bound and any direction. Holding true to traditional rules has never been the primary focus
@@ -76,7 +76,7 @@ happy or sad. Their associations become engrained in us. Such interpretations ma
 appear the way that they seem.</p>
 <p>Everyday life is full of unknown truths, which artists are there to explore, exploit, and
 stay in-touch with. Creative minds grant a temporary or permanent opportunity to free their own
-and others conscious from existing patterns and beliefs. Art describes different views of the
+and others consciousness from existing patterns and beliefs. Art describes different views of the
 world and the artist brings these perspectives to life.</p>
 
   <ThesisPlate caption="Fig. 28. Tyson Frederick, The Steps to Freedom, 2012, Processing 2.0 sketch application, digital print,

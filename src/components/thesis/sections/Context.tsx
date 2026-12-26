@@ -82,10 +82,10 @@ actually doing his own work, he is creating a consciousness to be exposed. The p
 transcends as the final product.</p>
 <p>While speaking of my influences, I mention artwork that has prompted my intent to bring
 a perspective into the viewer’s perception of the world. My Buddhist teacher, Scott Nanamura,
-of Lake Tahoe Community College, mentored a class in Eastern Studies: The Principals of Buddhism, in which he stated that the entirety of Buddhism is summed up as “A Radical Change
+of Lake Tahoe Community College, mentored a class in Eastern Studies: The Principles of Buddhism, in which he stated that the entirety of Buddhism is summed up as “A Radical Change
 of Mind/A Radical Change of Perspective.” I found the intention of my artwork unmasked by
 this new way to see. As I continue to embrace the ideas of Buddhism within my art, I reflect the
-important principal of “emptiness.” Emptiness is an underlying construction in the external and I
+important principle of “emptiness.” Emptiness is an underlying construction in the external and I
 am trying to represent a similar thing by layers of process, abstraction, chance, and randomness.
 I intend that their unfamiliarity display the importance of looking at things differently. The
 underlying structure is only recognized upon mindfulness or deep consideration.</p>
@@ -112,7 +112,7 @@ dimensions, http://gcraighobbs.com/praxis_hoop_mandala.html.">
 over history. I enjoy the notion of primitive or simple forms being of more importance than
 complex forms. The meaning of the circle has been taken for granted in such a way that it is
 assumed to be trivial in significance; humans have came up with all of its uses, definitions, and
-determine the circle to to be an object of science and physical purposes. An artist doesn’t look at
+determine the circle to be an object of science and physical purposes. An artist doesn’t look at
 the world or a circle in this fashion.</p>
 <p>The function of a circle can be many things and the idea of Buddhism is that reality can
 and will reveal different things as well. Looking deeper into objects and their different
@@ -127,7 +127,7 @@ encounter is based upon nothing but one’s self, the thoughts and actions being
 vision and sense. In this work, Buddha is being reflected like a mirror to himself, but instead of
 it being a mirror, it is a creation. He is seeing his own life, moment after moment, as the creator
 of his own existence.</p>
-<ThesisPlate caption="Fig. 5. Nam June Paik, TV Buddha, 1974, digital media, sculpture, unknown dimensions, Stedlijk
+<ThesisPlate caption="Fig. 5. Nam June Paik, TV Buddha, 1974, digital media, sculpture, unknown dimensions, Stedelijk
 Museum, Amsterdam., http://www.panoramio.com/photo/82556114.">
     <Image
       src="/images/thesis/nam-june-paik-tv-buddha.png"
@@ -141,13 +141,13 @@ Museum, Amsterdam., http://www.panoramio.com/photo/82556114.">
 able to question cause and effect. My view and identity, in relation to those notions, is
 something I can fall back on to literate my artwork. Historically, I have found the results of my
 process and aesthetics similar to many mainstream modern artists. I have found familiarity and
-difference with artists that include Pablo Picasso, Jackson Pollack, Wassily Kandinsky, Andy
+difference with artists that include Pablo Picasso, Jackson Pollock, Wassily Kandinsky, Andy
 Warhol, and Nam June-Paik; my work has an element of theirs. The familiarities within an
 artistic knowledge and space become my potential influences or predecessors and the differences
 allow me to contextualize myself. Though it is cliché, I find familiarity in their work. Visual
 aesthetics and theoretical relationships allow for identity. I’m not trying to be in an art movement, but I necessarily fall into them, as all artists do, depending on my aesthetics and
 theories, depending on my art. This is the case for any and all artwork.</p>
-<p>Jackson Pollack was fascinated by the inevitability of chance, process and moment. His
+<p>Jackson Pollock was fascinated by the inevitability of chance, process and moment. His
 aesthetics were to have no preconceived structure, instead the process and medium would dictate
 the artwork, and somehow could create artwork. Variability was introduced in the Modern era.
 This repetition of change came in many mediums and forms. It was intriguing to find variability
@@ -163,11 +163,11 @@ accepted artwork? Was it an evolutionary thing or a revolutionary thing? Art was
 spread to the non-elite, by virtue of production in modernism and postmodernism amidst the
 popularity of the artist on the rise. Art became about a different point of view, ultimately, many
 different points of view. This helped transition from modern to postmodern to contemporary.</p>
-<ThesisPlate caption="Fig. 6. J.M.G.C. and Pollack, Jackson, lucifer, 1974/2013, digital image, oil on canvas, unknown
+<ThesisPlate caption="Fig. 6. J.M.G.C. and Pollock, Jackson, lucifer, 1974/2013, digital image, oil on canvas, unknown
 dimensions, http://queenofthezeitgeist.blogspot.com/2010_04_01_archive.html.">
     <Image
-      src="/images/thesis/jmgc-pollack-lucifer.png"
-      alt="lucifer jackson pollack artwork"
+      src="/images/thesis/jmgc-pollock-lucifer.png"
+      alt="lucifer jackson pollock artwork"
       width={1920}
       height={1080}
       className="h-auto w-full rounded-md"
@@ -177,7 +177,7 @@ dimensions, http://queenofthezeitgeist.blogspot.com/2010_04_01_archive.html.">
 something or someone’s attempt at coercion. It is impossible to keep this out of life in western
 society, perhaps the whole world, without isolating oneself. The images that I see so many times
 over have become dull and boring; even though these advertisements, logos, concoctions are
-extreme in nature to grab society’s attention, my response to them has been deadened. This leads
+extreme in nature to grab society’s attention, my response to them has been deadened. This led
 me to seek new processes and unfamiliar results, which are very crucial in my practice.</p>
 <p>From an art historical viewpoint, this bombardment of media is thoroughly studied in
 “Immediacy, Hypermediacy, and Remediation,
