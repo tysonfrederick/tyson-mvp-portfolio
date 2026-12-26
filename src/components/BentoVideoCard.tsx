@@ -4,6 +4,7 @@ import { useEffect, useRef, useState } from "react";
 import Image from "next/image";
 import Link from "next/link";
 import { motion } from "framer-motion";
+import SwitchJournalCardPreview from "@/components/SwitchJournalCardPreview";
 import type { Project } from "@/app/data";
 
 type BentoVideoCardProps = {
@@ -33,10 +34,9 @@ export default function BentoVideoCard({ project }: BentoVideoCardProps) {
     Boolean(project.videoSrc) &&
     !videoReady;
   const isFoodShareHero = project.slug === "foodshare";
+  const isSwitchJournal = project.id === "switch-journal";
   const isErgoClick = project.id === "ergoclick";
-  const objectPosition =
-    project.id === "switch-journal" ? "object-left" : "object-center";
-  const mediaClassName = `absolute inset-0 h-full w-full object-cover ${objectPosition} transition-transform duration-700 ease-out group-hover:scale-105${
+  const mediaClassName = `absolute inset-0 h-full w-full object-cover object-center transition-transform duration-700 ease-out group-hover:scale-105${
     invertFallback ? " invert" : ""
   }${isErgoClick ? " brightness-95 contrast-105" : ""}`;
 
@@ -67,6 +67,8 @@ export default function BentoVideoCard({ project }: BentoVideoCardProps) {
               className="h-[72%] w-auto object-contain transition-transform duration-300 ease-out group-hover:scale-105 md:h-[86%]"
             />
           </div>
+        ) : isSwitchJournal ? (
+          <SwitchJournalCardPreview />
         ) : (
           <>
             <Image

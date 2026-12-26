@@ -69,12 +69,7 @@ export const portfolioData: PortfolioData = {
       description:
         "Academic publishing, editorial curation, and digital archiving for the CADRE Laboratory for New Media.",
       imagePath: "/switch-issue-28-masthead.jpg",
-      tags: [
-        "Academic Peer Review",
-        "Archival Research",
-        "CMS Architecture",
-        "Editorial Curation",
-      ],
+      tags: ["Academic Peer Review", "Archival Research", "CMS Architecture"],
       slug: "switch-journal",
     },
     {
