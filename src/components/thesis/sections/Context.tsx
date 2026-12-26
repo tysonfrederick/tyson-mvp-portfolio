@@ -72,8 +72,7 @@ process. I find that I could call the process my artwork, as Joe might. In his w
 Satyagraha Online: Gandhi’s March to Dandi in Second Life” (2008), I view his artwork as
 process during performance, a tribunal, linking time, space, and technology to achieve something
 good.</p>
-<p>“Over the course of 26 days, from March 12 – April 6, 2008, using a treadmill
-“Over the course of 26 days, from March 12 – April 6, 2008, using a treadmill
+<p>“Over the course of 26 days, from March 12 – April 6, 2008, using a treadmill 
 customized for cyberspace, I reenacted Mahatma Gandhi’s famous 1930 Salt
 March… I walked the entire 240 miles of the original march in real life and
 online in Second Life.”</p>
