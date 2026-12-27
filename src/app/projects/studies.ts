@@ -101,10 +101,23 @@ const caseStudies: CaseStudy[] = [
       alt: "Real-time simulation of the proprietary mechanical system",
     },
     interstitial: {
-      ...simulationStill,
+      src: "/sim-interior-flow.png",
       afterPhaseId: "3",
-      alt: "Viewport capture from the live Unreal Engine 4 simulation",
+      alt: "Close-up of the lit interior cutaway showing directional airflow and transfer vectors in Unreal Engine 4",
+      width: 1920,  // replace with actual width
+      height: 1080, // replace with actual height
+      caption: "Interior cutaway lit in Unreal Engine 4 to visualize internal flow and transfer paths.",
     },
+    figures: [
+      {
+        src: "/sim-dusk-exterior.png",
+        afterPhaseId: "6", // change to "4" if you prefer it right after Phase 4
+        alt: "Exterior dusk profile of the mechanical system rendered in Unreal Engine 4",
+        width: 1920,  // replace with actual width
+        height: 1080, // replace with actual height
+        caption: "Exterior dusk lighting and atmosphere pass from the final Unreal Engine 4 runtime.",
+      },
+    ],
     role: "Lead Creative Technologist (3D Modeler, UE4 Simulation Developer, Video Producer, UX Storyboarder)",
     client: "Confidential R&D client — industrial technology firm",
     timeline: "3-month freelance contract",
@@ -190,7 +203,7 @@ const caseStudies: CaseStudy[] = [
     ],
     outcome: [
       "Leadership received a 4.5-minute film that makes the internal process of a proprietary mechanical system readable. Unfinished CAD entered one end of the pipeline. A runtime UE4 simulation and an executive cut came out the other.",
-      "The contract proved the forecast. One person bid, staffed, and shipped the seats the scope actually required — modeler, simulation developer, storyboarder, and picture editor — inside a 200-hour baseline on a 3-month engagement. Bottlenecks were priced before they appeared: GPU class, mesh compatibility, Blueprint-driven events, and capture from the live viewport. Investors and the internal team could see the mechanism work, in order, with the physics labeled. That alignment was the product.",
+      "The contract proved the forecast. One person bid, staffed, and shipped the seats the scope actually required — modeler, simulation developer, storyboarder, and picture editor — within the 240-hour bottleneck ceiling on a 3-month engagement. Bottlenecks were priced before they appeared: GPU class, mesh compatibility, Blueprint-driven events, and capture from the live viewport. Investors and the internal team could see the mechanism work, in order, with the physics labeled. That alignment was the product.",
     ],
   },
   {
