@@ -36,9 +36,14 @@ export default function BentoVideoCard({ project }: BentoVideoCardProps) {
   const isFoodShareHero = project.slug === "foodshare";
   const isSwitchJournal = project.id === "switch-journal";
   const isErgoClick = project.id === "ergoclick";
-  const mediaClassName = `absolute inset-0 h-full w-full object-cover object-center transition-transform duration-700 ease-out group-hover:scale-105${
-    invertFallback ? " invert" : ""
-  }${isErgoClick ? " brightness-95 contrast-105" : ""}`;
+  const isPreview = !project.slug;
+  const mediaClassName = `absolute inset-0 h-full w-full object-cover object-center${
+    isPreview
+      ? ""
+      : " transition-transform duration-700 ease-out group-hover:scale-105"
+  }${invertFallback ? " invert" : ""}${
+    isErgoClick ? " brightness-95 contrast-105" : ""
+  }`;
 
   const card = (
     <motion.article
@@ -46,7 +51,11 @@ export default function BentoVideoCard({ project }: BentoVideoCardProps) {
       whileInView={{ opacity: 1, y: 0 }}
       viewport={{ once: true, amount: 0.2 }}
       transition={{ duration: 0.4, ease: [0.22, 1, 0.36, 1] }}
-      className="group flex h-full flex-col overflow-hidden rounded-2xl border border-white/10 bg-[#090D16] transition-all duration-300 hover:-translate-y-1 hover:border-white/30"
+      className={`group flex h-full flex-col overflow-hidden rounded-2xl border border-white/10 bg-[#090D16]${
+        isPreview
+          ? " cursor-default"
+          : " transition-all duration-300 hover:-translate-y-1 hover:border-white/30"
+      }`}
     >
       <div
         className={
@@ -105,6 +114,11 @@ export default function BentoVideoCard({ project }: BentoVideoCardProps) {
             ) : null}
           </>
         )}
+        {isPreview ? (
+          <span className="absolute right-4 top-4 z-20 rounded-full border border-zinc-700/70 bg-zinc-950/80 px-2.5 py-1 text-[11px] font-medium text-zinc-300 backdrop-blur-sm">
+            Hardware R&amp;D · Preview
+          </span>
+        ) : null}
       </div>
 
       <div className="z-10 flex flex-col gap-3 p-4 md:p-6">
