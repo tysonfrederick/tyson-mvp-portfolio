@@ -52,18 +52,18 @@ export const labExperiments: LabExperiment[] = [
   },
   {
     id: "fxd-sandbox",
-    title: "FXD Sandbox Live",
+    title: "FXD Sandbox",
     category: "Multimodal RAG · Career Telemetry",
-    status: "Frontend Live · Vector Wiring",
+    status: "UI Prototype · Backend Queued",
     statusTone: "cyan",
-    liveUrl: "https://fxd-sandbox.vercel.app",
+    liveUrl: "/labs/fxd-sandbox",
     screenshot: "/images/labs/fxd-sandbox.jpg",
     thesis:
       "Interactive career trace console querying 64,000 lines of longitudinal engineering & design archives via guided prompt seeds.",
     points: [
       "Eliminates blank-canvas recruiter paralysis with one-tap architectural trace seeds (FoodShare 4-Sided Flywheel, GameTrigger, Somatic UI, MFA Computer Vision).",
-      "Features somatic state transitions between ambient Online standby and emerald Knowledge Base Active trace execution.",
+      "Features somatic state transitions between ambient standby and a simulated emerald trace preview while the Supabase/pgvector backend remains queued.",
     ],
-    stack: ["Next.js", "Supabase pgvector", "RAG Architecture", "Vercel"],
+    stack: ["Next.js", "Somatic UI", "RAG Architecture", "Vercel"],
   },
 ];

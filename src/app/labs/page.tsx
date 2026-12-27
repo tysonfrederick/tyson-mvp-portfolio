@@ -5,7 +5,7 @@ import { getLabViews } from "@/data/lab-assets";
 export const metadata: Metadata = {
   title: "The Wedge Lab — Tyson Frederick",
   description:
-    "Live wedge apps and field telemetry: Shadow Telemetry, Wage Odometer, and FXD Sandbox Live.",
+    "Live wedge apps and field telemetry: Shadow Telemetry, Wage Odometer, and the FXD Sandbox UI prototype.",
 };
 
 export default function LabsPage() {
