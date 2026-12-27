@@ -39,7 +39,7 @@ const STEPS = [
   {
     id: "06",
     title: "Impact Validation",
-    system: '"You Just Fed 100 People!" Dopamine Loop',
+    system: '"12 lbs rescued · 120 people fed" Dopamine Loop',
     note: "1 lb. rescued = 10 people fed",
   },
 ] as const;
@@ -171,8 +171,9 @@ export default function FoodShareHandshakeModule() {
                         New share
                       </p>
                       <p className="mt-2 text-sm leading-relaxed text-amber-50">
-                        New Share available near you: 15 lbs of baked goods
-                        from The Corner Bakery
+                        New Share available near you: 12 lbs of surplus
+                        burritos &amp; sides from Iguana&apos;s (Downtown San
+                        Jose)
                       </p>
                     </div>
                   ) : null}
@@ -183,12 +184,13 @@ export default function FoodShareHandshakeModule() {
                         Share complete
                       </p>
                       <p className="mt-3 text-lg font-medium tracking-tight text-white">
-                        You Just Fed 100 People!
+                        12 lbs rescued · 120 people fed
                       </p>
                       <p className="mt-3 text-sm leading-relaxed text-emerald-50">
-                        Tyson, your 15-minute journey from Iguana&apos;s just
-                        saved 12 lbs of fresh food, effectively feeding 120
-                        people tonight.
+                        Tyson, your 15-minute journey from Iguana&apos;s
+                        (Downtown San Jose) just saved 12 lbs of surplus
+                        burritos &amp; sides, effectively feeding 120 people
+                        tonight.
                       </p>
                     </div>
                   ) : null}
@@ -219,7 +221,11 @@ export default function FoodShareHandshakeModule() {
 
                   {showChecklist ? (
                     <ul className="flex flex-col gap-2 text-sm text-slate-200">
-                      {["15 lbs of baked goods", "The Corner Bakery", "Thermal insulated bags"].map(
+                      {[
+                        "12 lbs of surplus burritos & sides",
+                        "Iguana's (Downtown San Jose)",
+                        "Thermal insulated bags",
+                      ].map(
                         (item) => (
                           <li
                             key={item}
