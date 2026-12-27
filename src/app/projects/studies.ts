@@ -123,7 +123,7 @@ const caseStudies: CaseStudy[] = [
       "4.5-minute real-time simulation and concept film for C-suite and investor review",
     challenge: [
       "Engineering held unfinished solid CAD for a complex hardware prototype. The geometry described a fluid-dynamics device, but it did not explain the device. Internal motion, process order, and the reason the mechanism mattered stayed invisible inside dense solids that a game engine could not run and an executive audience could not read.",
-      "The firm needed one film that carried three jobs at once: show core function, state the value proposition, and give leadership a feasibility artifact they could screen internally and with investors. Voiceover and caption copy would come from the engineering team. Everything else — models, simulation, capture, edit, annotation — had to come from a single contractor.",
+      "The firm needed one film that carried three jobs at once: show core function, state the value proposition, and give leadership a feasibility artifact they could screen internally and with investors. While the initial bid assumed engineering would provide the narration and caption copy, I ultimately authored, timed, and published the technical script myself. Everything else — models, simulation, capture, edit, annotation — had to come from a single contractor.",
       "I bid that scope before production started. The estimate collapsed four production seats into one owner: product storyboard, 3D modeling, Unreal Engine 4 development, and picture finishing. I set a 200-hour baseline, a 240-hour ceiling for rendering and tooling bottlenecks, and a fixed price through that ceiling. Phase gates required engineering review before the next stage opened. That forecast was the risk control. Hardware limits, mesh cost, Blueprint complexity, and capture throughput were named in the bid, not discovered at the deadline.",
     ],
     architectureIntro:
@@ -176,7 +176,7 @@ const caseStudies: CaseStudy[] = [
         id: "5",
         title: "Phase 5: Epistemic Annotation (After Effects)",
         paragraphs: [
-          "I overlaid the annotation system in After Effects: motion-graphic callouts, feature descriptors, and on-screen labels timed to the mechanical events. The engineering team supplied voiceover and caption text. I timed, designed, and placed the graphics so each invisible step inside the fluid-dynamics device had a visible name at the frame it occurred. The annotations explain the simulation. They do not decorate it.",
+          "I overlaid the annotation system in After Effects: motion-graphic callouts, feature descriptors, and on-screen labels timed to the mechanical events. I wrote and published the technical narration and caption copy directly from engineering reviews. I timed, designed, and placed the graphics so each invisible step inside the fluid-dynamics device had a visible name at the frame it occurred. The annotations explain the simulation. They do not decorate it.",
         ],
         gate: "annotated picture locked to the simulation beats.",
       },
@@ -184,7 +184,7 @@ const caseStudies: CaseStudy[] = [
         id: "6",
         title: "Phase 6: Final Delivery",
         paragraphs: [
-          "I returned to Premiere Pro, integrated the firm's corporate branding, mixed the supplied voiceover against the captured simulation audio, and delivered the 4.5-minute film. A final screening included a scheduled polish window. Clear deliverables across the contract were the mockups, the UE4-ready models, the completed simulation map with recordings, and the finished concept film. A contingency of up to 40 hours remained available after delivery for executive-presentation tweaks, outside the 240-hour production ceiling.",
+          "I returned to Premiere Pro, integrated the firm's corporate branding, mixed the background score against the captured simulation audio, finalized the published caption track, and delivered the 4.5-minute film. A final screening included a scheduled polish window. Clear deliverables across the contract were the mockups, the UE4-ready models, the completed simulation map with recordings, and the finished concept film. A contingency of up to 40 hours remained available after delivery for executive-presentation tweaks, outside the 240-hour production ceiling.",
         ],
       },
     ],
