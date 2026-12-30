@@ -28,7 +28,7 @@ const QUICK_SCAN = [
   {
     label: "Validation",
     value:
-      "508 Organic Instagram Followers & 5,137 Local Users Reached in a 60-Day Pre-Launch GTM Sprint (~$2.40 CPM); Bay Area Maker Faire Exhibition; $100k Venture & Hardware Fleet Model; 1,000 lbs/wk Alpha Target (33 partner venues) scaling to 10,000 lbs/wk (40,000+ lbs/mo — up to 100,000 meals/wk) at v1.0",
+      "508 Organic Instagram Followers & 5,137 Local Users Reached in a 60-Day Pre-Launch GTM Sprint (~$2.40 CPM); $100k Venture & Hardware Fleet Model; 1,000 lbs/wk Alpha Target (33 partner venues) scaling to 10,000 lbs/wk (40,000+ lbs/mo — up to 100,000 meals/wk) at v1.0",
   },
 ];
 

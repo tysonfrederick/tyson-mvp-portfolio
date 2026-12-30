@@ -98,7 +98,7 @@ export default function VentureSection() {
       <BulletList
         items={[
           "**Phase 1 — Santa Cruz County & Silicon Valley Alpha (`1,000 lbs/wk` Target):** Designed around two structured test phases across **Santa Cruz County** (Santa Cruz, Capitola, Soquel) and **Silicon Valley** (Winter 2016 – Fall 2017) to connect an initial alpha cohort of **25 restaurants, 5 markets, and 3 public venues/schools** rescuing **1,000 lbs of food per week (4,000 lbs/month)**.",
-          "**Phase 2 — Version 1.0 & South Bay Expansion (`10,000 lbs/wk` Target):** Scaling to **10,000 lbs/week (40,000+ lbs/month)** across **South San Jose, Campbell, and Santa Clara** ($500k stretch goal), validated publicly through an exhibition at the **Bay Area Maker Faire** and 3D spatial concept visualization methodologies.",
+          "**Phase 2 — Version 1.0 & South Bay Expansion (`10,000 lbs/wk` Target):** Scaling to **10,000 lbs/week (40,000+ lbs/month)** across **South San Jose, Campbell, and Santa Clara** ($500k stretch goal) and 3D spatial concept visualization methodologies.",
           "**Phase 3 — Crowdsourced West Coast Expansion & The 2026 AI Retrofit:** Empowering Patrons to vote in-app on which target city (**San Francisco, Seattle, Reno, Lake Tahoe, Eugene, or Salt Lake City**) unlocks the next physical orientation hub for every $250k milestone—now architected for autonomous scale on **Next.js, Vercel, Redis, and Supabase**.",
         ]}
       />
